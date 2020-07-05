@@ -1,0 +1,26 @@
+Outreach partners are to help spread word about PyCon India 2020.
+Any community or organisation can be an outreach partner.
+
+### What's expected of outreach partners:
+- To send mails in their respective mailing list to their user groups and post in their community social channels about PyCon India 2020.
+- Help in calling for speakers/mentors/reviewers for talk/workshop proposals.
+
+### What's expected by outreach partners:
+- Logo/Name mention of outreach partners on PyCon India 2020 website.
+- Mention about outreach partners on PyCon India social channels.
+
+If you feel there's a community or user group out there who might share out values and regards for what we're trying to accomplish, do reach out and update the data below.
+
+
+# Confirmed Partners
+| Organisation/Community/User group Name | Country | URL | twitter | Partner point of contact | PyCon India volunteer Point of contact| Partner Logo
+| --- | --- | --- | --- | --- | --- | --- |
+| ... | ... | ... | ... | ... | ... | ... |
+
+
+# Possible Partners
+| Organisation/Community/User group Name | Country | URL | twitter | Partner point of contact | PyCon India volunteer Point of contact|
+| --- | --- | --- | --- | --- | --- |
+| Python Mauritius User Group | Mauritius | https://www.pymug.com/ | https://twitter.com/pymugdotcom | [Abdur](https://twitter.com/osdotsystem) | [Anirudha](@anistark) |
+| ... | ... | ... | ... | ... | ... |
+
