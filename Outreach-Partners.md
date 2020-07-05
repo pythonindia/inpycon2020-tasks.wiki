@@ -21,6 +21,6 @@ If you feel there's a community or user group out there who might share out valu
 # Possible Partners
 | Organisation/Community/User group Name | Country | URL | twitter | Partner point of contact | PyCon India volunteer Point of contact|
 | --- | --- | --- | --- | --- | --- |
-| Python Mauritius User Group | Mauritius | https://www.pymug.com/ | https://twitter.com/pymugdotcom | [Abdur](https://twitter.com/osdotsystem) | [Anirudha](@anistark) |
+| Python Mauritius User Group | Mauritius | https://www.pymug.com/ | https://twitter.com/pymugdotcom | [Abdur](https://twitter.com/osdotsystem) | [Anirudha](/anistark) |
 | ... | ... | ... | ... | ... | ... |
 
