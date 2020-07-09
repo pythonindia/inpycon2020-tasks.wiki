@@ -60,3 +60,4 @@ These are then names of Keynote Speakers we received as suggestions from Social 
 * Nabagata Saha [@nabagatasaha](https://twitter.com/nabagatasaha)
 * James Powell [@dontusethiscode](https://twitter.com/dontusethiscode)
 * Dr. Chuck [@drchuck](https://twitter.com/drchuck)
+* David Lord [@davidism](https://twitter.com/davidism)
