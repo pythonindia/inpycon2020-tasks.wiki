@@ -1,4 +1,4 @@
-## Meeting Minutes 09-07-2020
+## Meeting Minutes Date: 09-07-2020, 6:00 PM - 7:00 PM
 
 * Outreach partners: Null community, OWASP, GDG's, etc.
 * CFP promotions: 
@@ -23,3 +23,5 @@
      * Siddhika
      * Manav
      * Abhishek Mishra
+
+[ Click here to access UG's Sheet ](https://docs.google.com/spreadsheets/d/1jvsU7ev2B6VZA_r8D4_oaMWhy5Mharia4UWrbqwNWZw/edit?usp=sharing)
