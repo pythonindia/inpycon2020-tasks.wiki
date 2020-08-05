@@ -11,6 +11,7 @@
 - [July 15th](https://pad.riseup.net/p/cfp-july-15)
 - [July 22nd](https://pad.riseup.net/p/cfp-july-22)
 - [July 29th](https://pad.riseup.net/p/cfp-july-29)
+- [Aug 5th](https://pad.riseup.net/p/cfp-aug-5)
 
 </p>
 </details>
