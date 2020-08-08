@@ -7,7 +7,13 @@ Any community or organisation can be an outreach partner.
 
 ### What's expected by outreach partners:
 - Logo/Name mention of outreach partners on PyCon India 2020 website.
-- Mention about outreach partners on PyCon India social channels.
+- Shout-out about outreach partners on PyCon India social channels.
+
+### Note:
+- Primary channel of communication will be [Zulip](https://pyconindia.zulipchat.com/), post confirmation.
+- There will not be any discounts on ticket prices or any other financial benefits of any kind, since PyCon India 2020 is a volunteer driven event.
+- Outreach partners for PyCon India 2020 will not be carried forward to further years.
+
 
 If you feel there's a community or user group out there who might share out values and regards for what we're trying to accomplish, do reach out and update the data below.
 
