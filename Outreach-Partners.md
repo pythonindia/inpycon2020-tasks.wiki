@@ -21,7 +21,7 @@ If you feel there's a community or user group out there who might share out valu
 # Confirmed Partners
 | Organisation/Community/User group Name | Country | URL | twitter | Partner point of contact | PyCon India volunteer Point of contact| Partner Logo
 | --- | --- | --- | --- | --- | --- | --- |
-| ... | ... | ... | ... | ... | ... | ... |
+| FOSS United | India | https://fossunited.org/ | fossunited | Vishal | Anirudha | [Logo](drive.google.com/file/d/1I1qBDIlCsVILfzZN2vFDvGkX_d7XMgMI/view?usp=sharing) |
 
 
 # Possible Partners
