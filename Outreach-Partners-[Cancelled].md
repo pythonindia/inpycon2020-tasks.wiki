@@ -1,3 +1,5 @@
+### This has to be cancelled due to lack of bandwidth.
+
 Outreach partners are to help spread word about PyCon India 2020.
 Any community or organisation can be an outreach partner.
 
